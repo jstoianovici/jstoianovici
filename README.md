@@ -21,11 +21,14 @@ Construction of responsive web applications using frontend and backend technolog
  *** 
 ### Human-Computer Interaction
 User-centred design, usability evaluation, interface prototyping, and accessibility principles.
+#### [UX/UI Chores App Prototype](https://jstoianovici.github.io/Data/)
  *** 
 ### Distributed and Cloud Computing
 Scalable systems, cloud deployment models, concurrency, and distributed architectures.
-
-### [Active Directory Home Lab](https://jstoianovici.github.io/Data/)
+#### [Microsoft Azure Virtual Machine](https://jstoianovici.github.io/Data/)
+***
+### Home Lab
+#### [Active Directory](https://jstoianovici.github.io/Data/)
 *** 
 ## Technical Skills
 
