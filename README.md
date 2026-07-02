@@ -3,6 +3,7 @@ BSc Computer Science Graduate - Projects
 ---
 
 ### Object-Oriented Programming
+#### [Online Booking Web App](https://jstoianovici.github.io/Data/)
 ***
 ### Databases 
 Development of relational database systems, query optimisation, and schema design.
@@ -10,6 +11,7 @@ Development of relational database systems, query optimisation, and schema desig
 #### [Inventory Management System](https://jstoianovici.github.io/Data/)
 ***
 ### Data Analysis
+#### [Statistical Analysis of Grape Morphology for Strategic Pricing in the Wine Industry](https://jstoianovici.github.io/Data/)
 ***
   
 ### Introduction to Web Development
