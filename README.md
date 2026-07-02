@@ -17,7 +17,7 @@ Development of relational database systems, query optimisation, and schema desig
 ### Introduction to Web Development
 Construction of responsive web applications using frontend and backend technologies.
 #### [Static Website](https://jstoianovici.github.io/Data/)
-#### [Prototype Web Application](https://jstoianovici.github.io/Data/)
+#### [Learning Platform Web Application](https://jstoianovici.github.io/Data/)
  *** 
 ### Human-Computer Interaction
 User-centred design, usability evaluation, interface prototyping, and accessibility principles.
