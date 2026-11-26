@@ -8,7 +8,7 @@ BSc Computer Science Graduate - Projects
 ### Databases 
 Development of relational database systems, query optimisation, and schema design.
 #### [Library Management System](https://jstoianovici.github.io/Data/)
-#### [Inventory Management System](https://jstoianovici.github.io/Data/)
+#### [Inventory Database for Online Platform](https://jstoianovici.github.io/Data/)
 ***
 ### Data Analysis
 #### [Statistical Analysis of Grape Morphology for Strategic Pricing in the Wine Industry](https://jstoianovici.github.io/Data/)
